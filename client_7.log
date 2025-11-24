@@ -1,0 +1,13 @@
+Ligado ao servidor em 127.0.0.1:12345
+Comandos disponíveis:
+  add <modelo> <ano> <preco> <marca:0-4> <combustivel:0-3>
+  remove <modelo>
+  get_by_marca <marca:0-4>
+  get_by_year <ano>
+  get_list_ordered_by_year
+  get_model_list
+  size
+  help
+  quit
+
+> Ligação encerrada.
